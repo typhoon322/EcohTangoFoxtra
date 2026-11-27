@@ -1,9 +1,9 @@
 ════════════════════════════════════════════
   🏦 Daily Fund Report
-  2026-11-26 18:38:23
+  2026-11-27 18:27:53
 ════════════════════════════════════════════
 
-Portfolio Risk: 2.0%
+Portfolio Risk: 2.1%
 Regime: Bear
 
 Strategy Allocation:
@@ -13,42 +13,43 @@ Strategy Allocation:
 
 Top Holdings:
   - 红利ETF 20%
-  - 沪深300ETF 18%
-  - 酒ETF 14%
+  - 沪深300ETF 16%
+  - 酒ETF 15%
   - 黄金ETF 14%
-  - 纳指ETF 10%
+  - 纳指ETF 11%
   - 中概互联ETF 10%
 
 Risk Contribution:
-  - 沪深300ETF: LOW
-  - 中概互联ETF: MED
   - 酒ETF: MED
-  - 黄金ETF: LOW
+  - 中概互联ETF: MED
+  - 沪深300ETF: LOW
+  - 黄金ETF: MED
   - 红利ETF: LOW
   - 纳指ETF: MED
-  - 创业板ETF: MED
+  - 创业板ETF: HIGH
   - 科创50ETF: HIGH
 
 Recommendation:
   → rebalance to target allocation
 
 Rebalance Signal:
-  → increase 510300 17.5%
-  → increase 159915 8.1%
-  → reduce 159985 11.7%
-  → reduce 512100 7.2%
-  → increase 513050 10.1%
-  → increase 512690 14.3%
-  → increase 518880 13.5%
-  → reduce 159928 7.9%
-  → reduce 510500 7.4%
-  → reduce 515080 8.0%
-  → increase 513100 10.5%
-  → reduce 512800 8.0%
-  → increase 510880 11.8%
+  → reduce 159869 9.2%
+  → reduce 512800 9.9%
+  → increase 512690 14.7%
+  → reduce 510500 7.8%
+  → increase 159915 7.9%
+  → reduce 512100 7.6%
+  → increase 513050 10.2%
+  → increase 510880 20.1%
+  → increase 510300 6.7%
+  → reduce 588000 5.7%
+  → increase 513100 10.8%
+  → reduce 159985 11.9%
+  → increase 518880 13.7%
+  → reduce 510050 9.8%
 
 Stability (v3.6):
   Status: NORMAL
 
-Risk Budget Detail: total=1.99% multiplier=0.66 max_single=0.66%
+Risk Budget Detail: total=2.15% multiplier=0.72 max_single=0.72%
 ════════════════════════════════════════════
