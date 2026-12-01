@@ -1,6 +1,6 @@
 ════════════════════════════════════════════
   🏦 Daily Fund Report
-  2026-11-30 21:40:34
+  2026-12-01 00:20:10
 ════════════════════════════════════════════
 
 Portfolio Risk: 1.8%
@@ -33,19 +33,19 @@ Recommendation:
   → rebalance to target allocation
 
 Rebalance Signal:
-  → reduce 159985 11.8%
+  → increase 513100 10.7%
   → increase 510300 6.8%
   → reduce 512800 10.0%
-  → increase 513100 10.7%
+  → increase 512690 14.7%
+  → reduce 159985 11.8%
+  → increase 518880 13.7%
   → reduce 510500 7.9%
   → reduce 510050 9.7%
-  → increase 159915 7.9%
-  → reduce 512100 7.8%
-  → increase 518880 13.7%
   → increase 510880 20.1%
+  → increase 159915 7.9%
   → increase 513050 10.2%
-  → increase 512690 14.7%
   → reduce 588000 5.8%
+  → reduce 512100 7.8%
 
 Stability (v3.6):
   Status: NORMAL
