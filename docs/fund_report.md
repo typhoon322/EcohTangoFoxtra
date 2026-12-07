@@ -1,9 +1,9 @@
 ════════════════════════════════════════════
   🏦 Daily Fund Report
-  2026-12-04 17:22:53
+  2026-12-07 22:08:01
 ════════════════════════════════════════════
 
-Portfolio Risk: 1.8%
+Portfolio Risk: 1.7%
 Regime: Bear
 
 Strategy Allocation:
@@ -33,20 +33,20 @@ Recommendation:
   → rebalance to target allocation
 
 Rebalance Signal:
-  → increase 510880 20.2%
-  → increase 159915 7.8%
-  → reduce 512800 9.9%
-  → reduce 159985 12.0%
-  → increase 518880 13.9%
-  → reduce 512100 7.7%
-  → reduce 510500 7.9%
+  → increase 510300 16.5%
+  → reduce 510500 7.8%
+  → reduce 159985 11.9%
+  → reduce 159869 8.9%
+  → increase 510880 10.3%
+  → reduce 159996 9.9%
+  → increase 518880 13.8%
+  → reduce 159928 10.0%
   → increase 513100 10.7%
-  → increase 510300 6.4%
-  → increase 513050 10.1%
-  → reduce 159928 9.9%
+  → increase 513050 10.2%
+  → increase 159915 7.8%
 
 Stability (v3.6):
   Status: NORMAL
 
-Risk Budget Detail: total=1.83% multiplier=0.71 max_single=0.61%
+Risk Budget Detail: total=1.70% multiplier=0.66 max_single=0.57%
 ════════════════════════════════════════════
