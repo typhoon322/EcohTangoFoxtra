@@ -1,6 +1,6 @@
 ════════════════════════════════════════════
   🏦 Daily Fund Report
-  2026-12-15 05:37:20
+  2026-12-16 03:56:20
 ════════════════════════════════════════════
 
 Portfolio Risk: 2.6%
@@ -14,7 +14,7 @@ Strategy Allocation:
 Top Holdings:
   - 红利ETF 21%
   - 沪深300ETF 16%
-  - 酒ETF 15%
+  - 酒ETF 14%
   - 黄金ETF 14%
   - 纳指ETF 11%
   - 中概互联ETF 10%
@@ -33,19 +33,18 @@ Recommendation:
   → regime shift Bear → HighVolatility, rebalance toward defensive
 
 Rebalance Signal:
-  → increase 513100 10.6%
-  → increase 518880 13.7%
-  → reduce 159869 9.3%
-  → reduce 515080 10.0%
+  → reduce 159928 10.0%
+  → reduce 515080 6.3%
+  → reduce 159996 9.9%
   → increase 513050 10.1%
-  → reduce 512100 7.8%
-  → reduce 510500 8.0%
   → increase 510300 16.4%
-  → reduce 159985 11.5%
-  → reduce 159928 9.9%
-  → reduce 159996 6.0%
-  → increase 159915 7.8%
   → increase 510880 10.7%
+  → reduce 510500 8.0%
+  → increase 159915 7.8%
+  → increase 518880 13.7%
+  → reduce 159985 11.3%
+  → reduce 512100 7.8%
+  → increase 513100 10.6%
 
 Stability (v3.6):
   Status: NORMAL
