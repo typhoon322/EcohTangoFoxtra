@@ -1,6 +1,6 @@
 ════════════════════════════════════════════
   🏦 Daily Fund Report
-  2026-12-17 15:22:43
+  2026-12-18 15:18:47
 ════════════════════════════════════════════
 
 Portfolio Risk: 2.6%
@@ -33,18 +33,18 @@ Recommendation:
   → regime shift Bear → HighVolatility, rebalance toward defensive
 
 Rebalance Signal:
-  → reduce 510500 8.0%
-  → reduce 515080 9.9%
-  → increase 513050 10.1%
-  → increase 159915 7.8%
-  → increase 510300 16.4%
-  → reduce 512100 7.9%
-  → reduce 159869 9.1%
+  → increase 510880 10.7%
   → reduce 159928 10.0%
-  → reduce 159985 5.7%
+  → increase 510300 16.4%
+  → increase 518880 13.7%
+  → reduce 159985 11.6%
+  → reduce 510500 8.0%
   → increase 513100 10.6%
-  → increase 510880 10.8%
-  → increase 518880 7.8%
+  → increase 159915 7.9%
+  → reduce 512170 6.4%
+  → reduce 512100 7.8%
+  → increase 513050 10.1%
+  → reduce 515080 10.0%
 
 Stability (v3.6):
   Status: NORMAL
